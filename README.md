@@ -2,6 +2,10 @@
 
 Zero-Playwright **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) for Cursor, Claude Code, and n8n engineers. Eliminates the `60,000–80,000` context-window token tax caused by bloated unoptimized OpenAPI 3.0/3.1 Swagger schemas.
 
+- **Run Hosted on Apify Store (Pay-Per-Event)**: [flyinghippo/openapi-mcp-optimizer](https://apify.com/flyinghippo/openapi-mcp-optimizer)
+- **Free Browser Companion**: [PromptVault Token Optimizer](https://tryouraitools.com/tools/promptvault/) · [Compliance & Security Hub](https://tryouraitools.com/kit/)
+- **Offline Pro Kit (One-Time License)**: [Claude Code & Multi-Agent Token Cost Guardrail Kit ($49)](https://9062378722276.gumroad.com/l/claude-code-token-cost-guardrail-kit)
+
 ## Quick Install in Claude Code / Claude Desktop / Cursor (`mcp.json`)
 
 ```json
