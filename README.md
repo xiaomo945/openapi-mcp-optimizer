@@ -10,7 +10,7 @@ Zero-Playwright **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (
 
 - **Run Hosted on Apify Store (Pay-Per-Event)**: [flyinghippo/openapi-mcp-optimizer](https://apify.com/flyinghippo/openapi-mcp-optimizer)
 - **Free Browser Companion**: [PromptVault Token Optimizer](https://tryouraitools.com/tools/promptvault/) · [Compliance & Security Hub](https://tryouraitools.com/kit/)
-- **Offline Pro Kit (One-Time License)**: [Claude Code & Multi-Agent Token Cost Guardrail Kit ($49)](https://9062378722276.gumroad.com/l/claude-code-token-cost-guardrail-kit)
+- **Offline Pro Kits (One-Time License)**: [**Buy `BP1` All-Access B2B Suite (`$149` Creem)**](https://www.creem.io/product/prod_4IW32tBICwiOF5P6j1QdEG) · [Claude Code & Multi-Agent Token Cost Guardrail Kit ($49 Gumroad)](https://9062378722276.gumroad.com/l/claude-code-token-cost-guardrail-kit)
 
 ## Quick Install in Claude Code / Claude Desktop / Cursor (`mcp.json`)
 
