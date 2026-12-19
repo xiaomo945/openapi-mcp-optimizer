@@ -6,11 +6,11 @@
 
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-xiaomo945-openapi-mcp-optimizer-4dec14fd/badge.svg)](https://www.tensorblock.co/mcp/servers/github-xiaomo945-openapi-mcp-optimizer-4dec14fd)
 
-Zero-Playwright **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) for Cursor, Claude Code, and n8n engineers. Eliminates the `60,000–80,000` context-window token tax caused by bloated unoptimized OpenAPI 3.0/3.1 Swagger schemas.
+Zero-Playwright **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) for Cursor, Claude Code, and n8n engineers. Reduces the amount of OpenAPI 3.0/3.1 schema text sent to an agent. Savings depend on the input specification and the operations retained.
 
 - **Run Hosted on Apify Store (Pay-Per-Event)**: [flyinghippo/openapi-mcp-optimizer](https://apify.com/flyinghippo/openapi-mcp-optimizer)
 - **Free Browser Companion & Guide**: [PromptVault Token Optimizer](https://tryouraitools.com/tools/promptvault/) · [Cross-LLM Prompt Handoff Context Guide](https://tryouraitools.com/guides/prompt-ops/cross-llm-claude-chatgpt-cursor-handoff-prompt-context-format/) · [Compliance & Security Hub](https://tryouraitools.com/kit/)
-- **Offline Pro Kits (One-Time License)**: [**Buy `BP1` All-Access B2B Suite (`$149` Creem)**](https://www.creem.io/product/prod_4IW32tBICwiOF5P6j1QdEG) · [Claude Code & Multi-Agent Token Cost Guardrail Kit ($49 Gumroad)](https://9062378722276.gumroad.com/l/claude-code-token-cost-guardrail-kit)
+- **Offline Usage Kit**: [Claude Code & Multi-Agent Token Cost Guardrail Kit ($49 Gumroad)](https://9062378722276.gumroad.com/l/claude-code-token-cost-guardrail-kit)
 
 ## Quick Install in Claude Code / Claude Desktop / Cursor (`mcp.json`)
 
