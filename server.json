@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.xiaomo945/openapi-mcp-optimizer",
+  "title": "OpenAPI MCP Optimizer",
+  "description": "MCP Server for compressing bloated OpenAPI 3.0/3.1 JSON/YAML specs into token-efficient schemas for AI coding agents.",
+  "repository": {
+    "url": "https://github.com/xiaomo945/openapi-mcp-optimizer",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "openapi-mcp-optimizer",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
