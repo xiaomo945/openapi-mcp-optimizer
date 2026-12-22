@@ -9,7 +9,7 @@
 Zero-Playwright **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) for Cursor, Claude Code, and n8n engineers. Reduces the amount of OpenAPI 3.0/3.1 schema text sent to an agent. Savings depend on the input specification and the operations retained.
 
 - **Run Hosted on Apify Store (Pay-Per-Event)**: [flyinghippo/openapi-mcp-optimizer](https://apify.com/flyinghippo/openapi-mcp-optimizer)
-- **Free Browser Companion & Guide**: [PromptVault Token Optimizer](https://tryouraitools.com/tools/promptvault/) · [Cross-LLM Prompt Handoff Context Guide](https://tryouraitools.com/guides/prompt-ops/cross-llm-claude-chatgpt-cursor-handoff-prompt-context-format/) · [Compliance & Security Hub](https://tryouraitools.com/kit/)
+- **Free Browser Companion & Guide**: [PromptVault Token Optimizer](https://tryouraitools.com/tools/promptvault/?utm_source=github&utm_medium=readme&utm_campaign=openapi_mcp_optimizer) · [Cross-LLM Prompt Handoff Context Guide](https://tryouraitools.com/guides/prompt-ops/cross-llm-claude-chatgpt-cursor-handoff-prompt-context-format/?utm_source=github&utm_medium=readme&utm_campaign=openapi_mcp_optimizer) · [Compliance & Security Hub](https://tryouraitools.com/kit/?utm_source=github&utm_medium=readme&utm_campaign=openapi_mcp_optimizer)
 - **Offline Usage Kit**: [Claude Code & Multi-Agent Token Cost Guardrail Kit ($49 Gumroad)](https://9062378722276.gumroad.com/l/claude-code-token-cost-guardrail-kit)
 
 ## Quick Install in Claude Code / Claude Desktop / Cursor (`mcp.json`)
@@ -43,7 +43,7 @@ node src/main.mjs --mcp-stdio
 ## Team Prompt-Cache & Offline Compliance Suites
 
 Upgrade team prompt-cache & MCP security via our $49 Claude Code Token Cost Guardrail Kit or $99 Enterprise MCP Security Kit at:
-- https://tryouraitools.com/kit/
+- https://tryouraitools.com/kit/?utm_source=github&utm_medium=readme&utm_campaign=openapi_mcp_optimizer
 
 ## Local Verification
 
