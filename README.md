@@ -50,3 +50,8 @@ Upgrade team prompt-cache & MCP security via our $49 Claude Code Token Cost Guar
 ```bash
 npm test
 ```
+
+## Free 2027 AI Compliance Checklists (Gist)
+
+- **EU AI Act Art.50 & Annex III Compliance Checklist (1-Page Gist)**: https://gist.github.com/xiaomo945/ead5d57dade794de1f6aa01ba7303e09
+- **2027 B2B Micro-SaaS Security & SOC 2 Readiness Checklist (1-Page Gist)**: https://gist.github.com/xiaomo945/011611efb55320887d0dc8bdb3c17bcc
