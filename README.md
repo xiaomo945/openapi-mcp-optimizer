@@ -57,3 +57,7 @@ npm test
 - **2027 B2B Micro-SaaS Security & SOC 2 Readiness Checklist (1-Page Gist)**: https://gist.github.com/xiaomo945/011611efb55320887d0dc8bdb3c17bcc
 - **All 10 Free 2027 Compliance & Security Checklists (Master Index Gist)**: https://gist.github.com/xiaomo945/1f9313d6413dcced0ee33b0f5e3bfce5
 - **Free 1-Page 2027 B2B MSA, DPA & Mutual NDA Redline Playbook (Gist)**: https://gist.github.com/xiaomo945/27e3193075a6d0919eeba53def9fef93
+
+## 2027 Empirical Benchmark: MCP Schema Token Tax & Cache Invalidation (n=32 npm MCP Servers)
+- **Full Interactive Report (TryOurAITools)**: [https://tryouraitools.com/research/mcp-schema-token-tax-benchmark-2027/](https://tryouraitools.com/research/mcp-schema-token-tax-benchmark-2027/?utm_source=github&utm_medium=readme&utm_campaign=reportB_mcp_tax)
+- **Open Sanitized CSV & SVGs (GitHub Gist)**: [https://gist.github.com/xiaomo945/2844672bc7b16f9b1f8c8e3eaef50a71](https://gist.github.com/xiaomo945/2844672bc7b16f9b1f8c8e3eaef50a71)
